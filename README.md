@@ -18,6 +18,14 @@ flowchart TD
 - The camera board receives its event over serial from a separate controller.
 - The firmware prepares a short text alert and a still image.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| AI-Thinker ESP32-CAM | UART event and snapshot controller | AI-Thinker pin map declared in sketch |
+| Camera module | JPEG still capture | Sensor model not stated in sketch |
+| External UART event controller | Trigger source | Separate controller, exact board not established by this sketch |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -43,3 +51,11 @@ flowchart TD
 
 - Camera signals listed as internal pins describe the existing AI-Thinker board map. They are not additional external wiring instructions.
 - The public documentation omits messaging credentials, accounts, and delivery endpoints.
+
+## Release notes
+
+- The public sketch records a JPEG frame locally on a UART test event and reports its byte count. Messaging, network credentials, and the old insecure transport are omitted.
+
+## Source files
+
+- [source/firmware/esp32cam_event_alert/esp32cam_event_alert.ino](source/firmware/esp32cam_event_alert/esp32cam_event_alert.ino)
