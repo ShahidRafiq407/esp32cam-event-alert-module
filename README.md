@@ -2,6 +2,8 @@
 
 An ESP32-CAM module that responds to a hardware-controller event, captures a still image, and sends a notification through a messaging service.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete ESP32-CAM Event Alert Module guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/esp32-cam-event-alert-module/).
+
 **Stage** · Firmware prototype
 
 ## System overview
@@ -59,3 +61,7 @@ flowchart TD
 ## Source files
 
 - [source/firmware/esp32cam_event_alert/esp32cam_event_alert.ino](source/firmware/esp32cam_event_alert/esp32cam_event_alert.ino)
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
